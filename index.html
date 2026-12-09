@@ -35,13 +35,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-  <title>Schell Refrigeração | Comercial, Industrial e Residencial em Criciúma</title>
+  <title>Schell Refrigeração | Controle Térmico Sem Margem Para Erro</title>
   <meta name="description" content="Schell Refrigeração em Criciúma e região. Montagem e manutenção de câmaras frias, equipamentos comerciais, PMOC, VRF, Chiller e climatização residencial." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.schellrefrigeracao.com.br/" />
 
   <meta property="og:type" content="business.business" />
-  <meta property="og:title" content="Schell Refrigeração | Refrigeração Comercial e Climatização" />
+  <meta property="og:title" content="Schell Refrigeração | Controle Térmico Sem Margem Para Erro" />
   <meta property="og:description" content="Projetos, instalação e manutenção especializada em câmaras frias, equipamentos comerciais e climatização em Criciúma e região." />
   <meta property="og:url" content="https://www.schellrefrigeracao.com.br/" />
   <meta property="og:image" content="https://www.schellrefrigeracao.com.br/logo-schell-quadrado.png" />
@@ -73,16 +73,14 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-ZWDG86VH"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-ZWDG86VH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#about" onclick="closeMobile()">Quem Somos</a>
-    <a href="#services" onclick="closeMobile()">Serviços</a>
-    <a href="#testimonials" onclick="closeMobile()">Avaliações</a>
+    <a href="index.html" onclick="closeMobile()">Início</a>
+    <a href="empresas.html" onclick="closeMobile()">Para Empresas</a>
+    <a href="residencial.html" onclick="closeMobile()">Para Residências</a>
+    <a href="#portfolio" onclick="closeMobile()">Obras Realizadas</a>
     <a href="#contact" onclick="closeMobile()">Orçamento</a>
   </div>
 
@@ -96,16 +94,17 @@
   <!-- NAV -->
   <nav id="navbar">
     <div class="logo">
-      <a href="#hero">
+      <a href="index.html">
         <img src="logo-schell-quadrado.png" alt="Logo Schell Refrigeração" />
         <span class="brand-name">Schell <span>Refrigeração</span></span>
       </a>
     </div>
     <ul class="nav-links">
+      <li><a href="index.html" class="active">Início</a></li>
+      <li><a href="empresas.html">Para Empresas</a></li>
+      <li><a href="residencial.html">Para Residências</a></li>
+      <li><a href="#portfolio">Obras</a></li>
       <li><a href="#about">Quem Somos</a></li>
-      <li><a href="#services">Serviços</a></li>
-      <li><a href="#testimonials">Avaliações</a></li>
-      <li><a href="#contact">Contato</a></li>
     </ul>
     <a href="#contact" class="nav-cta">Solicitar Orçamento</a>
     <button class="hamburger" id="hamburger" onclick="toggleMobile()" aria-label="Menu">
@@ -117,12 +116,13 @@
   <section id="hero">
     <img src="logo-schell-quadrado.png" alt="" class="hero-watermark" aria-hidden="true" />
     <div class="hero-container">
-      <span class="hero-badge">Atendimento Técnico em Criciúma, Sul de SC e Norte do RS</span>
+      <span class="hero-badge">Criciúma · Sul de SC · Norte do RS</span>
+      <span class="hero-slogan">Controle térmico sem margem para erro</span>
       <h1 class="hero-title">Refrigeração comercial e climatização com <span>rigor técnico.</span></h1>
-      <p class="hero-sub">Projetos, instalação e manutenção de câmaras frias, equipamentos comerciais, sistemas VRF/Chiller e ar-condicionado residencial com acompanhamento direto do responsável técnico.</p>
+      <p class="hero-sub">Projetos, instalação e manutenção de câmaras frias, equipamentos comerciais, sistemas VRF/Chiller e ar-condicionado residencial com acompanhamento direto do especialista.</p>
       <div class="hero-actions">
         <a href="#contact" class="btn-primary">Solicitar Orçamento Técnico</a>
-        <a href="#services" class="btn-ghost">Conhecer Serviços</a>
+        <a href="#portfolio" class="btn-ghost">Ver Obras Realizadas</a>
       </div>
 
       <div class="hero-proof">
@@ -142,112 +142,214 @@
     </div>
   </section>
 
-  <!-- BRANDS BAR -->
-  <div class="brands-bar">
-    <div class="brands-inner">
-      <span class="brands-title">Equipamentos e componentes:</span>
-      <div class="brands-list">
-        <span class="brand-tag">DAIKIN</span>
-        <span class="brand-tag">MITSUBISHI</span>
-        <span class="brand-tag">CARRIER</span>
-        <span class="brand-tag">DANFOSS</span>
-        <span class="brand-tag">COPELAND</span>
-        <span class="brand-tag">ELGIN</span>
-        <span class="brand-tag">GREE</span>
-      </div>
+  <!-- SEGMENTATION (EMPRESAS vs RESIDÊNCIAS) -->
+  <div class="segments-bar">
+    <div class="segments-grid">
+      <a href="empresas.html" class="segment-card reveal">
+        <div>
+          <span class="segment-tag">Comercial & Industrial</span>
+          <h3>Para Empresas, Mercados e Clínicas</h3>
+          <p>Montagem e manutenção de câmaras frias, balcões frigoríficos, ilhas de congelados, sistemas VRF/Chiller e emissão de PMOC obrigatório.</p>
+        </div>
+        <span class="segment-cta">Ver soluções para empresas →</span>
+      </a>
+
+      <a href="residencial.html" class="segment-card reveal">
+        <div>
+          <span class="segment-tag">Conforto & Eficiência</span>
+          <h3>Para Residências e Condomínios</h3>
+          <p>Instalação de ar-condicionado split e multi-split com acabamento limpo, tubulação dimensionada, vácuo técnico e higienização completa.</p>
+        </div>
+        <span class="segment-cta">Ver soluções residenciais →</span>
+      </a>
     </div>
   </div>
 
-  <!-- ABOUT -->
+  <!-- ABOUT & TEAM -->
   <section id="about">
-    <div class="container about-grid">
-      <div class="founder-frame reveal">
-        <img src="israel-schell.png" alt="Israel Schell – Fundador da Schell Refrigeração" />
-        <div class="founder-caption">
-          <div>
-            <strong>Israel Schell</strong>
-            <span>Fundador & Especialista em Refrigeração</span>
+    <div class="container">
+      <div class="about-grid">
+        <div class="founder-frame reveal">
+          <img src="israel-schell.png" alt="Israel Schell – Fundador da Schell Refrigeração" />
+          <div class="founder-caption">
+            <div>
+              <strong>Israel Schell</strong>
+              <span>Fundador & Especialista em Refrigeração</span>
+            </div>
+            <img src="logo-schell-quadrado.png" alt="" aria-hidden="true" />
           </div>
-          <img src="logo-schell-quadrado.png" alt="" aria-hidden="true" />
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Quem Somos</span>
+          <h2 class="section-title">Atendimento direto com quem entende do seu equipamento.</h2>
+          <p>Fundada em 2019 a partir dos mais de 15 anos de experiência de <strong>Israel Schell</strong> no setor de refrigeração e climatização, a Schell Refrigeração atende supermercados, açougues, restaurantes, indústrias e residências no sul de Santa Catarina e norte do Rio Grande do Sul.</p>
+          <p>Diferente de serviços improvisados, cada instalação ou manutenção segue os procedimentos exigidos pelos fabricantes — incluindo pressurização com nitrogênio, desidratação com bomba de vácuo e dimensionamento térmico adequado para evitar paradas inesperadas e reduzir o consumo de energia.</p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-title">Segurança Operacional</div>
+              <div class="pillar-desc">Diagnóstico preciso para evitar perda de mercadorias em câmaras frias e balcões.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-title">Normas Técnicas e PMOC</div>
+              <div class="pillar-desc">Conformidade total com a Lei 13.589/2018 para empresas e clínicas.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-title">Eficiência Energética</div>
+              <div class="pillar-desc">Ajuste fino de carga térmica e componentes para menor gasto na conta de luz.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-title">Peças e Marcas Originais</div>
+              <div class="pillar-desc">Trabalho técnico com compressores e sistemas das principais fabricantes.</div>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div class="about-content reveal">
-        <span class="section-eyebrow">Quem Somos</span>
-        <h2 class="section-title">Atendimento direto com quem entende do seu equipamento.</h2>
-        <p>Fundada em 2019 a partir dos mais de 15 anos de experiência de <strong>Israel Schell</strong> no setor de refrigeração e climatização, a Schell Refrigeração atende supermercados, açougues, restaurantes, indústrias e residências no sul de Santa Catarina e norte do Rio Grande do Sul.</p>
-        <p>Diferente de serviços improvisados, cada instalação ou manutenção segue os procedimentos exigidos pelos fabricantes — incluindo pressurização com nitrogênio, desidratação com bomba de vácuo e dimensionamento térmico adequado para evitar paradas inesperadas e reduzir o consumo de energia.</p>
-
-        <div class="pillars-grid">
-          <div class="pillar-card">
-            <div class="pillar-title">Segurança Operacional</div>
-            <div class="pillar-desc">Diagnóstico preciso para evitar perda de mercadorias em câmaras frias e balcões.</div>
+      <!-- EQUIPE TÉCNICA -->
+      <div class="team-strip reveal">
+        <div>
+          <span class="section-eyebrow">Nossa Equipe</span>
+          <h3 style="font-size:1.35rem; color:var(--navy);">Profissionais preparados em campo</h3>
+          <p style="font-size:.88rem; color:var(--text-muted); margin-top:.4rem;">Equipe própria treinada para atender chamados comerciais e residenciais com agilidade e organização.</p>
+        </div>
+        <div class="team-cards">
+          <div class="team-member">
+            <strong>Israel Schell</strong>
+            <span>Fundador · Projetos & Refrigeração Comercial</span>
           </div>
-          <div class="pillar-card">
-            <div class="pillar-title">Normas Técnicas e PMOC</div>
-            <div class="pillar-desc">Conformidade total com a Lei 13.589/2018 para empresas e clínicas.</div>
+          <div class="team-member">
+            <strong>Davi Schell</strong>
+            <span>Técnico de Campo · Instalação & Manutenção</span>
           </div>
-          <div class="pillar-card">
-            <div class="pillar-title">Eficiência Energética</div>
-            <div class="pillar-desc">Ajuste fino de carga térmica e componentes para menor gasto na conta de luz.</div>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-title">Peças e Marcas Originais</div>
-            <div class="pillar-desc">Trabalho técnico com compressores e sistemas das principais fabricantes.</div>
+          <div class="team-member">
+            <strong>Equipe Técnica</strong>
+            <span>Suporte Preventivo & Atendimento Regional</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section id="services">
+  <!-- PORTFOLIO CAROUSEL -->
+  <section id="portfolio" class="bg-alt">
     <div class="container">
-      <span class="section-eyebrow reveal">Soluções Técnicas</span>
-      <h2 class="section-title reveal">Serviços em Refrigeração e Climatização</h2>
-      <p class="section-desc reveal">Atendimento completo desde o dimensionamento do projeto até planos periódicos de manutenção preventiva.</p>
-
-      <div class="services-grid">
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg></div>
-          <h3 class="service-name">Montagem e Manutenção de Câmaras Frias</h3>
-          <p class="service-desc">Projetos, instalação, regulagem e reparo de câmaras de resfriados e congelados para mercados, açougues, restaurantes e indústrias.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+      <div class="portfolio-header">
+        <div>
+          <span class="section-eyebrow reveal">Portfólio Real</span>
+          <h2 class="section-title reveal">Obras e Instalações Realizadas</h2>
+          <p class="section-desc reveal">Exemplos de projetos executados em câmaras frias, climatização comercial e residências na região.</p>
         </div>
-
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 8h16M6 8v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M9 4h6a2 2 0 0 1 2 2v2H7V6a2 2 0 0 1 2-2z"/></svg></div>
-          <h3 class="service-name">Instalação e Reparo de Equipamentos Comerciais</h3>
-          <p class="service-desc">Manutenção corretiva e preventiva em balcões frigoríficos, ilhas de congelados, expositores refrigerados e freezers comerciais.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+        <div class="testimonials-nav">
+          <button class="test-btn" id="workPrev" aria-label="Anterior">←</button>
+          <button class="test-btn" id="workNext" aria-label="Próximo">→</button>
         </div>
+      </div>
 
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-          <h3 class="service-name">Manutenção Preventiva e Higienização</h3>
-          <p class="service-desc">Limpeza técnica de serpentinas, verificação elétrica e mecânica para evitar quebras de compressor e manter o rendimento térmico.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+      <div class="carousel-wrap">
+        <div class="carousel-track" id="workTrack">
+          <div class="work-card">
+            <div class="work-media">
+              <span class="work-badge">Comercial · Criciúma</span>
+              <!-- Substitua o bloco abaixo por: <img src="obra-camara-fria.jpg" alt="Câmara fria instalada" /> -->
+              <div class="work-placeholder">
+                <img src="logo-schell-quadrado.png" alt="" />
+                <div>Foto real: Câmara Fria de Resfriados e Congelados</div>
+              </div>
+            </div>
+            <div class="work-body">
+              <h3>Montagem de Câmara Fria</h3>
+              <p>Painéis isotérmicos, unidade condensadora dimensionada e quadro de comando digital para operação contínua.</p>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-media">
+              <span class="work-badge">Supermercados · Região</span>
+              <!-- Substitua por: <img src="obra-balcao-frigorifico.jpg" alt="Balcão frigorífico" /> -->
+              <div class="work-placeholder">
+                <img src="logo-schell-quadrado.png" alt="" />
+                <div>Foto real: Linha de Balcões e Expositores</div>
+              </div>
+            </div>
+            <div class="work-body">
+              <h3>Refrigeração para Açougue e Mercado</h3>
+              <p>Instalação e regulagem de balcões expositores e ilhas de congelados com foco em estabilidade térmica.</p>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-media">
+              <span class="work-badge">Residencial · Criciúma</span>
+              <!-- Substitua por: <img src="obra-split-residencial.jpg" alt="Climatização residencial" /> -->
+              <div class="work-placeholder">
+                <img src="logo-schell-quadrado.png" alt="" />
+                <div>Foto real: Instalação Split Inverter</div>
+              </div>
+            </div>
+            <div class="work-body">
+              <h3>Climatização Residencial</h3>
+              <p>Infraestrutura em cobre, teste de estanqueidade com nitrogênio, vácuo técnico e acabamento limpo.</p>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-media">
+              <span class="work-badge">Corporativo · PMOC</span>
+              <!-- Substitua por: <img src="obra-vrf-pmoc.jpg" alt="Sistema VRF e PMOC" /> -->
+              <div class="work-placeholder">
+                <img src="logo-schell-quadrado.png" alt="" />
+                <div>Foto real: Manutenção Preventiva e PMOC</div>
+              </div>
+            </div>
+            <div class="work-body">
+              <h3>Manutenção Preventiva e PMOC</h3>
+              <p>Higienização técnica de evaporadoras, medição elétrica e emissão de laudos conforme Lei 13.589/2018.</p>
+            </div>
+          </div>
         </div>
+      </div>
+      <div class="carousel-dots" id="workDots"></div>
+    </div>
+  </section>
 
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-          <h3 class="service-name">Climatização Residencial</h3>
-          <p class="service-desc">Instalação e manutenção de ar-condicionado split e multi-split com acabamento limpo, tubulação de cobre adequada e vácuo no sistema.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+  <!-- LOCAL CLIENTS & BRANDS -->
+  <section id="clients">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--copper-l);">Credibilidade Regional</span>
+      <h2 class="section-title">Segmentos e parceiros atendidos na região</h2>
+      <p class="section-desc">Atuação constante em estabelecimentos que não podem parar, de Criciúma a Torres.</p>
+
+      <div class="clients-grid reveal">
+        <div class="client-box">
+          <strong>Supermercados & Mercearias</strong>
+          <span>Câmaras frias, ilhas e balcões refrigerados</span>
         </div>
-
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M6 2h10l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><polyline points="8 11 11 14 16 9"/></svg></div>
-          <h3 class="service-name">Elaboração e Execução de PMOC</h3>
-          <p class="service-desc">Plano de Manutenção, Operação e Controle obrigatório por lei (Lei 13.589/2018) para ambientes climatizados de uso público e coletivo.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+        <div class="client-box">
+          <strong>Açougues & Frigoríficos</strong>
+          <span>Controle rigoroso de temperatura e umidade</span>
         </div>
+        <div class="client-box">
+          <strong>Restaurantes & Padarias</strong>
+          <span>Câmaras de preparo, freezers e climatização</span>
+        </div>
+        <div class="client-box">
+          <strong>Clínicas, Lojas & Residências</strong>
+          <span>PMOC, VRF, splits e manutenção preventiva</span>
+        </div>
+      </div>
 
-        <div class="service-card reveal">
-          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-          <h3 class="service-name">Sistemas Centrais VRF & Chiller</h3>
-          <p class="service-desc">Instalação e manutenção especializada em sistemas de fluxo de refrigerante variável e resfriadores de líquido para edifícios e indústrias.</p>
-          <a href="#contact" class="service-link">Solicitar orçamento →</a>
+      <div class="brands-strip">
+        <span class="brands-strip-title">Fabricantes e componentes atendidos:</span>
+        <div class="brands-list">
+          <span class="brand-tag">DAIKIN</span>
+          <span class="brand-tag">MITSUBISHI</span>
+          <span class="brand-tag">CARRIER</span>
+          <span class="brand-tag">DANFOSS</span>
+          <span class="brand-tag">COPELAND</span>
+          <span class="brand-tag">ELGIN</span>
+          <span class="brand-tag">GREE</span>
         </div>
       </div>
     </div>
@@ -261,9 +363,15 @@
           <span class="section-eyebrow reveal">Avaliações</span>
           <h2 class="section-title reveal">O que nossos clientes dizem</h2>
         </div>
-        <div class="testimonials-nav">
-          <button class="test-btn" id="testPrev" aria-label="Anterior">←</button>
-          <button class="test-btn" id="testNext" aria-label="Próximo">→</button>
+        <div class="testimonials-actions">
+          <!-- Atualize o href abaixo com o link direto do Perfil da Empresa no Google -->
+          <a href="https://www.google.com/search?q=Schell+Refrigera%C3%A7%C3%A3o+Crici%C3%BAma" target="_blank" rel="noopener" class="btn-google">
+            <span>★ Ver avaliações no Google</span>
+          </a>
+          <div class="testimonials-nav">
+            <button class="test-btn" id="testPrev" aria-label="Anterior">←</button>
+            <button class="test-btn" id="testNext" aria-label="Próximo">→</button>
+          </div>
         </div>
       </div>
 
@@ -392,15 +500,16 @@
     <div class="footer-inner">
       <div class="footer-top">
         <div class="logo">
-          <a href="#hero">
+          <a href="index.html">
             <img src="logo-schell-quadrado.png" alt="Schell Refrigeração" />
             <span class="brand-name">Schell <span>Refrigeração</span></span>
           </a>
         </div>
         <ul class="footer-links">
-          <li><a href="#about">Quem Somos</a></li>
-          <li><a href="#services">Serviços</a></li>
-          <li><a href="#testimonials">Avaliações</a></li>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="empresas.html">Para Empresas</a></li>
+          <li><a href="residencial.html">Para Residências</a></li>
+          <li><a href="#portfolio">Obras</a></li>
           <li><a href="#contact">Contato</a></li>
         </ul>
       </div>
@@ -419,11 +528,9 @@
   </footer>
 
   <script>
-    // Nav scroll
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
 
-    // Mobile menu
     function toggleMobile() {
       const open = document.getElementById('mobileMenu').classList.toggle('open');
       document.getElementById('hamburger').classList.toggle('open', open);
@@ -435,13 +542,42 @@
       document.body.style.overflow = '';
     }
 
-    // Reveal on scroll
     const io = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
     }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Testimonials slider
+    // Carrossel de Obras com bolinhas
+    const workTrack = document.getElementById('workTrack');
+    const workDots = document.getElementById('workDots');
+    let workIdx = 0;
+    function getWorkVisible() { return window.innerWidth <= 768 ? 1 : (window.innerWidth <= 960 ? 2 : 3); }
+    function updateWorkDots() {
+      const visible = getWorkVisible();
+      const max = Math.max(0, workTrack.children.length - visible);
+      workDots.innerHTML = '';
+      for (let i = 0; i <= max; i++) {
+        const b = document.createElement('button');
+        b.className = 'dot' + (i === workIdx ? ' active' : '');
+        b.ariaLabel = 'Slide ' + (i + 1);
+        b.onclick = () => { workIdx = i; slideWork(0); };
+        workDots.appendChild(b);
+      }
+    }
+    function slideWork(dir) {
+      const visible = getWorkVisible();
+      const max = Math.max(0, workTrack.children.length - visible);
+      workIdx = Math.max(0, Math.min(workIdx + dir, max));
+      const gap = window.innerWidth <= 768 ? 0 : 24;
+      const step = (workTrack.parentElement.offsetWidth - gap * (visible - 1)) / visible + gap;
+      workTrack.style.transform = `translateX(-${workIdx * step}px)`;
+      updateWorkDots();
+    }
+    document.getElementById('workPrev').onclick = () => slideWork(-1);
+    document.getElementById('workNext').onclick = () => slideWork(1);
+    updateWorkDots();
+
+    // Carrossel de Depoimentos
     const testTrack = document.getElementById('testTrack');
     let testIdx = 0;
     function slideTest(dir) {
@@ -454,7 +590,8 @@
     }
     document.getElementById('testPrev').onclick = () => slideTest(-1);
     document.getElementById('testNext').onclick = () => slideTest(1);
-    window.addEventListener('resize', () => { testIdx = 0; slideTest(0); });
+
+    window.addEventListener('resize', () => { testIdx = 0; slideTest(0); workIdx = 0; slideWork(0); });
 
     // FAQ
     const faqs = [
@@ -502,9 +639,7 @@
         return;
       }
 
-      if (typeof registrarConversao === 'function') {
-        registrarConversao('Y0ySCNDqkcAdEI-69ZRF');
-      }
+      if (typeof registrarConversao === 'function') registrarConversao('Y0ySCNDqkcAdEI-69ZRF');
 
       if (sendMode === 'whatsapp') {
         const text = encodeURIComponent(`Olá! Gostaria de um orçamento.\n*Nome/Empresa:* ${nome}\n*Tel:* ${tel}\n*Serviço:* ${servico}\n*Detalhes:* ${msg}`);
@@ -526,14 +661,9 @@
             access_key: 'de5c51ac-c3b9-431d-92fb-0b7d3c756427',
             subject: `Novo Orçamento pelo Site – ${servico}`,
             from_name: 'Site Schell Refrigeração',
-            Nome: nome,
-            Telefone: tel,
-            Email: email,
-            Servico: servico,
-            Mensagem: msg
+            Nome: nome, Telefone: tel, Email: email, Servico: servico, Mensagem: msg
           })
         });
-
         const result = await response.json();
         if (result.success) {
           this.reset();
