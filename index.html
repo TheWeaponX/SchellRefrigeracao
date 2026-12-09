@@ -1,40 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-BR" prefix="og: https://ogp.me/ns#">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ZWDG86VH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-ZWDG86VH');</script>
+  <!-- End Google Tag Manager -->
 
-  <!-- Conversões Google Ads – Schell Refrigeração (AW-18565913871)
-     Colar na <head> do site, logo DEPOIS da tag do Google que já existe. -->
-<script>
-(function () {
-  function conversao(label) {
-    if (typeof window.gtag !== 'function') return;
-    window.gtag('event', 'conversion', {
-      send_to: 'AW-18565913871/' + label,
-      value: 1.0,
-      currency: 'BRL'
-    });
-  }
+  <!-- Google Ads (gtag.js) – AW-18565913871 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18565913871"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18565913871');
 
-  // Clique em qualquer link de WhatsApp (botão flutuante, cabeçalho, rodapé...)
-  document.addEventListener('click', function (e) {
-    var link = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href*="whatsapp://"]');
-    if (link) conversao('p0e_CM3qkcAdEI-69ZRF'); // Clique no WhatsApp – Site
-  }, true);
+    function registrarConversao(label) {
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'conversion', {
+        send_to: 'AW-18565913871/' + label,
+        value: 1.0,
+        currency: 'BRL'
+      });
+    }
 
-  // Envio do formulário de contato
-  document.addEventListener('submit', function (e) {
-    if (e.target && e.target.tagName === 'FORM') conversao('Y0ySCNDqkcAdEI-69ZRF'); // Envio do formulário – Site
-  }, true);
-})();
-</script>
-  
+    // Clique em qualquer link de WhatsApp (botão flutuante, cabeçalho, rodapé...)
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href*="whatsapp://"]');
+      if (link) registrarConversao('p0e_CM3qkcAdEI-69ZRF'); // Clique no WhatsApp – Site
+    }, true);
+  </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
@@ -251,7 +249,7 @@
     .service-card:hover { border-color: var(--gold); background: var(--navy-m); }
     .service-icon { width: 40px; height: 40px; margin-bottom: 1.4rem; color: var(--gold); }
     .service-icon svg { width: 100%; height: 100%; stroke: currentColor; fill: none; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
-    .service-name { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin-bottom: .6rem; }
+    .service-name { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; margin-bottom: .6rem; line-height: 1.2; }
     .service-desc { font-size: .82rem; line-height: 1.75; color: var(--white-d); }
     .service-link {
       display: inline-block; margin-top: 1.3rem; font-size: .68rem;
@@ -397,6 +395,10 @@
   </style>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-ZWDG86VH"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
@@ -437,7 +439,7 @@
   <section id="hero">
     <div class="hero-content">
       <span class="hero-tag">Refrigeração Comercial & Residencial · Criciúma e Região</span>
-      <h1 class="hero-title">Precisão técnica<br/>em <em>refrigeração</em><br/>para seu negócio.</h1>
+      <h1 class="hero-title">Precisão técnica<br/>em <em>refrigeração</em><br/>e climatização.</h1>
       <p class="hero-sub">Projetos, instalação e manutenção especializada para empresas e residências que exigem alto padrão de execução.</p>
       <div class="hero-actions">
         <a href="#contact" class="btn-primary">Solicitar Orçamento</a>
@@ -483,7 +485,7 @@
     <div class="about-text reveal">
       <span class="section-label">Nossa História</span>
       <h2 class="section-title">Atendimento direto<br/>com quem <em>entende.</em></h2>
-      <p>Fundada em 2019 a partir dos mais de 15 anos de experiência de <strong>Israel Schell</strong>, a empresa é referência no sul de Santa Catarina e norte do RS. Da análise técnica à entrega, você conta com execução limpa, sem improvisos e com garantia.</p>
+      <p>Fundada em 2019 a partir dos mais de 15 anos de experiência de <strong>Israel Schell</strong>, a empresa é referência no sul de Santa Catarina e norte do RS, atendendo desde residências até grandes supermercados, açougues, restaurantes e indústrias da região. Da análise técnica à entrega, você conta com execução limpa, sem improvisos e com garantia.</p>
       <div class="about-values">
         <div class="about-value">
           <div class="about-value-title">Confiabilidade</div>
@@ -513,43 +515,43 @@
     <div class="services-grid">
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 10h8M8 14h5"/></svg></div>
-        <div class="service-name">Câmaras Frias</div>
-        <p class="service-desc">Projetos e montagem sob medida para restaurantes, açougues, supermercados e indústria alimentícia.</p>
+        <div class="service-name">Montagem e Manutenção de Câmaras Frias</div>
+        <p class="service-desc">Projetos, instalação e manutenção sob medida para restaurantes, açougues, supermercados e indústria alimentícia.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
 
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 8h16M6 8v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M9 4h6a2 2 0 0 1 2 2v2H7V6a2 2 0 0 1 2-2z"/></svg></div>
-        <div class="service-name">Equipamentos Comerciais</div>
-        <p class="service-desc">Instalação e manutenção de freezers, balcões frigoríficos, ilhas e expositores refrigerados.</p>
+        <div class="service-name">Instalação e Reparo de Equipamentos Comerciais</div>
+        <p class="service-desc">Atendimento técnico para freezers, balcões frigoríficos, ilhas e expositores refrigerados de estabelecimentos comerciais.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
 
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-        <div class="service-name">Manutenção Preventiva</div>
-        <p class="service-desc">Planos periódicos de revisão e higienização para prolongar a vida útil e o rendimento dos sistemas.</p>
+        <div class="service-name">Manutenção Preventiva e Higienização</div>
+        <p class="service-desc">Planos periódicos de revisão, limpeza técnica e controle para prolongar a vida útil e o rendimento dos sistemas.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
 
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
         <div class="service-name">Climatização Residencial</div>
-        <p class="service-desc">Instalação de ar-condicionado de alta performance, silencioso e integrado à arquitetura.</p>
+        <p class="service-desc">Instalação e manutenção de ar-condicionado de alta performance, silencioso e integrado à arquitetura da sua casa.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
 
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M6 2h10l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><polyline points="8 11 11 14 16 9"/></svg></div>
-        <div class="service-name">PMOC</div>
-        <p class="service-desc">Plano de Manutenção, Operação e Controle conforme a Lei 13.589/2018 com laudos técnicos.</p>
+        <div class="service-name">Elaboração e Execução de PMOC</div>
+        <p class="service-desc">Plano de Manutenção, Operação e Controle conforme a Lei 13.589/2018 com emissão de laudos técnicos.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
 
       <div class="service-card reveal">
         <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
-        <div class="service-name">VRF & Chiller</div>
-        <p class="service-desc">Sistemas de climatização central e resfriamento de água para edifícios, hotéis e indústrias.</p>
+        <div class="service-name">Sistemas Centrais VRF & Chiller</div>
+        <p class="service-desc">Instalação e manutenção de climatização central e resfriamento de água para edifícios, hotéis e indústrias.</p>
         <a href="#contact" class="service-link">Solicitar cotação →</a>
       </div>
     </div>
@@ -558,7 +560,7 @@
   <!-- TESTIMONIALS -->
   <section id="testimonials">
     <span class="section-label reveal">Depoimentos</span>
-    <h2 class="section-title reveal">O que nossos clientes <em>dizem.</em></h2>
+    <h2 class="section-title reveal">O que nossos <em>clientes</em> dizem.</h2>
 
     <div class="testimonials-wrap">
       <div class="testimonials-track" id="testTrack">
@@ -567,7 +569,7 @@
           <p class="test-text">"A Schell Refrigeração nos atende há mais de uma década com extrema competência. Sempre demonstrou responsabilidade, confiança e alto nível técnico em cada projeto."</p>
           <div class="test-author">
             <div class="test-avatar">E</div>
-            <div><div class="test-name">Eduardo Cunha</div><div class="test-role">Empresário</div></div>
+            <div><div class="test-name">Eduardo C.</div><div class="test-role">Empresário</div></div>
           </div>
         </div>
 
@@ -576,7 +578,7 @@
           <p class="test-text">"Excelente profissional! Realizou a instalação e higienização dos aparelhos de ar-condicionado com muita técnica e capricho. Preço justo e trabalho impecável."</p>
           <div class="test-author">
             <div class="test-avatar">G</div>
-            <div><div class="test-name">Gerusa Schell</div><div class="test-role">Cliente Residencial</div></div>
+            <div><div class="test-name">Gerusa S.</div><div class="test-role">Cliente Residencial</div></div>
           </div>
         </div>
 
@@ -585,7 +587,7 @@
           <p class="test-text">"Todas as vezes que procurei pelos serviços da Schell Refrigeração, resolveram além do esperado. São profissionais muito solícitos e comprometidos."</p>
           <div class="test-author">
             <div class="test-avatar">J</div>
-            <div><div class="test-name">John Sebastian Lopes</div><div class="test-role">Cliente</div></div>
+            <div><div class="test-name">John Sebastian L.</div><div class="test-role">Cliente</div></div>
           </div>
         </div>
 
@@ -594,7 +596,7 @@
           <p class="test-text">"Ótimo atendimento, pontualidade e serviço altamente profissional."</p>
           <div class="test-author">
             <div class="test-avatar">J</div>
-            <div><div class="test-name">João Vitor</div><div class="test-role">Engenheiro Mecatrônico</div></div>
+            <div><div class="test-name">João V.</div><div class="test-role">Engenheiro Mecatrônico</div></div>
           </div>
         </div>
       </div>
@@ -623,7 +625,7 @@
 
       <div class="contact-detail">
         <div class="contact-detail-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><strong>Área de Atendimento</strong>Criciúma, Içara, Forquilhinha, Tubarão, Araranguá, Sombrio e Torres</div>
+        <div><strong>Área de Atendimento</strong>Criciúma, Içara, Forquilhinha, Tubarão, Araranguá, Sombrio, Torres e outros municípios na região</div>
       </div>
 
       <div class="faq-box" id="faqList"></div>
@@ -648,9 +650,9 @@
         <label for="service">Serviço</label>
         <select id="service">
           <option value="" disabled selected>Selecione uma opção</option>
-          <option>Câmaras Frias</option>
-          <option>Equipamentos Comerciais</option>
-          <option>Manutenção Preventiva</option>
+          <option>Montagem e Manutenção de Câmaras Frias</option>
+          <option>Instalação e Reparo de Equipamentos Comerciais</option>
+          <option>Manutenção Preventiva e Higienização</option>
           <option>Climatização Residencial</option>
           <option>PMOC / VRF / Chiller</option>
           <option>Outro</option>
@@ -743,7 +745,7 @@
     const faqs = [
       { q: 'Qual a frequência ideal de manutenção preventiva?', a: 'Recomendamos manutenção preventiva trimestral para manter a eficiência e evitar falhas.' },
       { q: 'Realizam visita técnica para orçamento?', a: 'Sim. Avaliamos o espaço e dimensionamos o equipamento ideal para cada projeto.' },
-      { q: 'Quais cidades vocês atendem?', a: 'Atendemos Criciúma, Içara, Forquilhinha, Tubarão, Araranguá, Sombrio e Torres.' }
+      { q: 'Quais cidades vocês atendem?', a: 'Atendemos Criciúma, Içara, Forquilhinha, Tubarão, Araranguá, Sombrio, Torres e outros municípios na região.' }
     ];
     document.getElementById('faqList').innerHTML = faqs.map((f, i) => `
       <div class="faq-item">
@@ -783,6 +785,11 @@
       if (!nome || !tel || !email || !msg) {
         status.innerHTML = '<span style="color:#e74c3c;">Preencha todos os campos obrigatórios (*).</span>';
         return;
+      }
+
+      // Dispara conversão de envio do formulário apenas quando os dados são válidos
+      if (typeof registrarConversao === 'function') {
+        registrarConversao('Y0ySCNDqkcAdEI-69ZRF');
       }
 
       if (sendMode === 'whatsapp') {
